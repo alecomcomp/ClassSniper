@@ -1,10 +1,15 @@
 {
   "result": "ok",
   "detail": null,
-  "scraped_at": "2026-11-30T06:26:38.853131+11:00",
-  "class_count": 2286,
+  "scraped_at": "2026-11-30T06:27:27.900485+11:00",
+  "class_count": 1774,
   "centers_total": 10,
-  "centers_failed": [],
+  "centers_failed": [
+    "Rockdale",
+    "Newtown",
+    "Chatswood",
+    "North Sydney"
+  ],
   "contract_breaks": {},
   "unmapped_locations": []
 }
