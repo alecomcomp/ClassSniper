@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "105book82236",
-    "date": "2027-01-04",
-    "time": "11:15 AM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Ahlex Leyva",
-    "location": "Haymarket",
-    "remaining_spots": 18,
-    "capacity": 38
-  },
-  {
-    "booking_id": "101book121648",
-    "date": "2027-01-04",
-    "time": "11:15 AM",
-    "name": "OUTSIDE THE BOX",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 23,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book100707",
-    "date": "2027-01-04",
-    "time": "11:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book74595",
     "date": "2027-01-04",
     "time": "11:30 AM",
